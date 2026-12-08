@@ -543,11 +543,6 @@
    "sector": "Information Technology"
   },
   {
-   "ticker": "AES",
-   "name": "AES Corporation",
-   "sector": "Utilities"
-  },
-  {
    "ticker": "AFL",
    "name": "Aflac",
    "sector": "Financials"
@@ -816,11 +811,6 @@
    "ticker": "BBY",
    "name": "Best Buy",
    "sector": "Consumer Discretionary"
-  },
-  {
-   "ticker": "TECH",
-   "name": "Bio-Techne",
-   "sector": "Health Care"
   },
   {
    "ticker": "BIIB",
@@ -2478,6 +2468,11 @@
    "sector": "Financials"
   },
   {
+   "ticker": "RKT",
+   "name": "Rocket Companies",
+   "sector": "Financials"
+  },
+  {
    "ticker": "ROK",
    "name": "Rockwell Automation",
    "sector": "Industrials"
@@ -2546,6 +2541,11 @@
    "ticker": "NOW",
    "name": "ServiceNow",
    "sector": "Information Technology"
+  },
+  {
+   "ticker": "SN",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary"
   },
   {
    "ticker": "SHW",
