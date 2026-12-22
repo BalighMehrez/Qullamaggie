@@ -16,11 +16,6 @@
    "sector": "Consumer Discretionary"
   },
   {
-   "ticker": "ALNY",
-   "name": "Alnylam Pharmaceuticals",
-   "sector": "Health Care"
-  },
-  {
    "ticker": "GOOGL",
    "name": "Alphabet Inc. (Class A)",
    "sector": "Technology"
@@ -48,6 +43,11 @@
   {
    "ticker": "ADI",
    "name": "Analog Devices",
+   "sector": "Technology"
+  },
+  {
+   "ticker": "ANT",
+   "name": "Anthropic",
    "sector": "Technology"
   },
   {
@@ -146,11 +146,6 @@
    "sector": "Consumer Discretionary"
   },
   {
-   "ticker": "CRWV",
-   "name": "CoreWeave",
-   "sector": "Technology"
-  },
-  {
    "ticker": "COST",
    "name": "Costco",
    "sector": "Consumer Discretionary"
@@ -169,11 +164,6 @@
    "ticker": "DDOG",
    "name": "Datadog",
    "sector": "Technology"
-  },
-  {
-   "ticker": "DXCM",
-   "name": "DexCom",
-   "sector": "Health Care"
   },
   {
    "ticker": "FANG",
@@ -211,9 +201,19 @@
    "sector": "Health Care"
   },
   {
+   "ticker": "GM",
+   "name": "General Motors",
+   "sector": "Consumer Discretionary"
+  },
+  {
    "ticker": "GILD",
    "name": "Gilead Sciences",
    "sector": "Health Care"
+  },
+  {
+   "ticker": "HLT",
+   "name": "Hilton Worldwide",
+   "sector": "Consumer Discretionary"
   },
   {
    "ticker": "HONA",
@@ -251,6 +251,11 @@
    "sector": "Consumer Staples"
   },
   {
+   "ticker": "KMB",
+   "name": "Kimberly-Clark",
+   "sector": "Consumer Staples"
+  },
+  {
    "ticker": "KLAC",
    "name": "KLA Corporation",
    "sector": "Technology"
@@ -281,6 +286,11 @@
    "sector": "Technology"
   },
   {
+   "ticker": "MDLN",
+   "name": "Medline Inc.",
+   "sector": "Health Care"
+  },
+  {
    "ticker": "MELI",
    "name": "Mercado Libre",
    "sector": "Consumer Discretionary"
@@ -288,11 +298,6 @@
   {
    "ticker": "META",
    "name": "Meta Platforms",
-   "sector": "Technology"
-  },
-  {
-   "ticker": "MCHP",
-   "name": "Microchip Technology",
    "sector": "Technology"
   },
   {
@@ -354,11 +359,6 @@
    "ticker": "ORLY",
    "name": "O'Reilly Automotive",
    "sector": "Consumer Discretionary"
-  },
-  {
-   "ticker": "ODFL",
-   "name": "Old Dominion Freight Line",
-   "sector": "Industrials"
   },
   {
    "ticker": "PCAR",
